@@ -1,0 +1,14 @@
+
+{
+  "name": "strapi-v5-backend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@strapi/strapi": "5.0.0"
+  },
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build"
+  }
+}
